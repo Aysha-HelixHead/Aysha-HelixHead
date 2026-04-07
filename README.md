@@ -12,5 +12,5 @@ Here are some ideas to get you started:
 - 💬 Ask me about bioinformatics, biotechnology, data analysis, and research writing 
 - 📫 How to reach me: nadeemaysha25@gmail.com , or via linkedin https://www.linkedin.com/in/aysha-nadeem
 - 😄 Pronouns: she/her
-- ⚡ Fun fact: I can code and cook complex recipes🍚 
+- ⚡ Fun fact: I can code and cook complex recipes!🍚 
 -->
